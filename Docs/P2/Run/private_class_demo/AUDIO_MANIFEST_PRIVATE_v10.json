@@ -1,0 +1,203 @@
+{
+  "files": [
+    {
+      "id": "30049",
+      "condition": "original",
+      "path": "audio/30049_original.wav",
+      "sha256": "f53f50cb3097d1942b51d8569863eefacb398475c4d53baf24fac2f27e64239a",
+      "historical_neural": false
+    },
+    {
+      "id": "30049",
+      "condition": "alpha065",
+      "path": "audio/30049_alpha065.wav",
+      "sha256": "158947bd59c2f34d5fe8f7bc46cf537d311331ebadea9fcb2e2508a5aa1bf46e",
+      "historical_neural": false
+    },
+    {
+      "id": "30049",
+      "condition": "alpha075",
+      "path": "audio/30049_alpha075.wav",
+      "sha256": "91f938f3509919c9dcb3615d839d5c36bd6dc3e88874522d7852187c2377f843",
+      "historical_neural": false
+    },
+    {
+      "id": "30049",
+      "condition": "alpha080",
+      "path": "audio/30049_alpha080.wav",
+      "sha256": "971ee26c9af5e4bb8264f315ab8734a6a41be486569b8458d4592c9cb41d4486",
+      "historical_neural": false
+    },
+    {
+      "id": "30049",
+      "condition": "alpha085",
+      "path": "audio/30049_alpha085.wav",
+      "sha256": "b615bea278abcc1bc883bda49f7d59d5011a17ab3149b4426ff0d7b7f8e1b2de",
+      "historical_neural": false
+    },
+    {
+      "id": "30049",
+      "condition": "alpha095",
+      "path": "audio/30049_alpha095.wav",
+      "sha256": "23fdd738bc5f141e2f098cd6e93c8f0b3b9ece71b6c810140b49aa865c2862df",
+      "historical_neural": false
+    },
+    {
+      "id": "30049",
+      "condition": "private_knnvc_historical",
+      "path": "audio/30049_private_knnvc_historical.wav",
+      "sha256": "a74717a70b24c15e1d34c53387940cd2dab6d0034cb1bf98f59e7f0b7b704771",
+      "historical_neural": true
+    },
+    {
+      "id": "6503",
+      "condition": "original",
+      "path": "audio/6503_original.wav",
+      "sha256": "a8b16213b5ef50a8c0d1fea4478f07f2190a885daf7b5685a174a9390dce6a75",
+      "historical_neural": false
+    },
+    {
+      "id": "6503",
+      "condition": "alpha065",
+      "path": "audio/6503_alpha065.wav",
+      "sha256": "2293599be2e163770e54f0ef5a26830ae454a56495e220fb4f38bfd2e69f92ff",
+      "historical_neural": false
+    },
+    {
+      "id": "6503",
+      "condition": "alpha075",
+      "path": "audio/6503_alpha075.wav",
+      "sha256": "57e595e796ab0cfea7ece0d5825f3731da417002e396a743c93c5d3ed836f23b",
+      "historical_neural": false
+    },
+    {
+      "id": "6503",
+      "condition": "alpha080",
+      "path": "audio/6503_alpha080.wav",
+      "sha256": "6620bf535614b741457d0af0053c5ab9c979ac1bfeb9aa4f40a79b1d8ee76a6d",
+      "historical_neural": false
+    },
+    {
+      "id": "6503",
+      "condition": "alpha085",
+      "path": "audio/6503_alpha085.wav",
+      "sha256": "ac4c65518ff74b095e91aae75b4b98b43d94ca1670fb22340ff460b802e90384",
+      "historical_neural": false
+    },
+    {
+      "id": "6503",
+      "condition": "alpha095",
+      "path": "audio/6503_alpha095.wav",
+      "sha256": "7051a9794535fe6c931346bf4895287c59ec30eb56de8abfd310bb6788e5ccb5",
+      "historical_neural": false
+    },
+    {
+      "id": "6503",
+      "condition": "private_knnvc_historical",
+      "path": "audio/6503_private_knnvc_historical.wav",
+      "sha256": "04feb1d627e6e12fd516595c19d5e7979084e2403bd6ddbf689086be6caa02ec",
+      "historical_neural": true
+    },
+    {
+      "id": "59549",
+      "condition": "original",
+      "path": "audio/59549_original.wav",
+      "sha256": "6f78428c6ec89a428cc63081bb00d6772286eb029c4c9c6a212b3df8b0e4b34c",
+      "historical_neural": false
+    },
+    {
+      "id": "59549",
+      "condition": "alpha065",
+      "path": "audio/59549_alpha065.wav",
+      "sha256": "aed720b4ca4b69f6480c2522198199136f18dd5a7f8ac9f71be3904884bf080f",
+      "historical_neural": false
+    },
+    {
+      "id": "59549",
+      "condition": "alpha075",
+      "path": "audio/59549_alpha075.wav",
+      "sha256": "2749b7d0d7d018c52c3deeb914d6c24ae785225903358e306848068bf4aae50c",
+      "historical_neural": false
+    },
+    {
+      "id": "59549",
+      "condition": "alpha080",
+      "path": "audio/59549_alpha080.wav",
+      "sha256": "adc5f9a5a3800361e175ed24c9cf5bccdd4c64d8753ed4d5444542a3ca328a02",
+      "historical_neural": false
+    },
+    {
+      "id": "59549",
+      "condition": "alpha085",
+      "path": "audio/59549_alpha085.wav",
+      "sha256": "8f0871a330368cf5d246fbd8c20ee0ec66286e1499a7818d14d3d763b10111c1",
+      "historical_neural": false
+    },
+    {
+      "id": "59549",
+      "condition": "alpha095",
+      "path": "audio/59549_alpha095.wav",
+      "sha256": "e651412d85228e4f3db16c102cdc97baee3227744d0344114310521a4c75da08",
+      "historical_neural": false
+    },
+    {
+      "id": "59549",
+      "condition": "private_knnvc_historical",
+      "path": "audio/59549_private_knnvc_historical.wav",
+      "sha256": "666e2d7de6297bf6fedd6d767a1f69aef868a74b0262eb97980ab00c3c83ef14",
+      "historical_neural": true
+    },
+    {
+      "id": "13205",
+      "condition": "original",
+      "path": "audio/13205_original.wav",
+      "sha256": "5f842a30ade07fdd504c35b3f55b37f9e1d8ff24ae5cfbed5ded7f7a966ba0f3",
+      "historical_neural": false
+    },
+    {
+      "id": "13205",
+      "condition": "alpha065",
+      "path": "audio/13205_alpha065.wav",
+      "sha256": "62189bdff451af998c9b0c6912c44d6e6209698323f0576d9166946462f9b506",
+      "historical_neural": false
+    },
+    {
+      "id": "13205",
+      "condition": "alpha075",
+      "path": "audio/13205_alpha075.wav",
+      "sha256": "57ac8fe91fcdbe19ea670e8a90b5e5f9edb50cf4ba8bd51913022bc028d19fa9",
+      "historical_neural": false
+    },
+    {
+      "id": "13205",
+      "condition": "alpha080",
+      "path": "audio/13205_alpha080.wav",
+      "sha256": "d5be757d3e5dae38ac5e45b0e8c077698c8ccf82fd3f8f3566e7f33378921eba",
+      "historical_neural": false
+    },
+    {
+      "id": "13205",
+      "condition": "alpha085",
+      "path": "audio/13205_alpha085.wav",
+      "sha256": "38b649c2f0c00a05aaab2bd727f052655d92d9466ff26cb481700eae31fefc45",
+      "historical_neural": false
+    },
+    {
+      "id": "13205",
+      "condition": "alpha095",
+      "path": "audio/13205_alpha095.wav",
+      "sha256": "95cf4767d97966cad95bdb538a530d91d2430f34e33a155e583258bffc5dd8f2",
+      "historical_neural": false
+    },
+    {
+      "id": "13205",
+      "condition": "private_knnvc_historical",
+      "path": "audio/13205_private_knnvc_historical.wav",
+      "sha256": "fa7563f008bd3c362596004553fc36d9464e8d3b617bf113f248285888d5870e",
+      "historical_neural": true
+    }
+  ],
+  "files_count": 28,
+  "human_source_overlap": 0,
+  "redistribution": "PRIVATE_CLASSROOM_ONLY_NOT_PUBLIC_GITHUB"
+}
